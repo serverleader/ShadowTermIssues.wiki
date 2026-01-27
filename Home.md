@@ -1,6 +1,6 @@
 Welcome to the ShadowTermIssues wiki!
 
-
+[AI Command Helper Guide](https://github.com/serverleader/ShadowTermIssues/wiki/AI-Command-Helper-Setup-Guide)
 
 [Location Based Features Guide](https://github.com/serverleader/ShadowTermIssues/wiki/Location%E2%80%90Based-Features)
 
